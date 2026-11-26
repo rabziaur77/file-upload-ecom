@@ -56,5 +56,4 @@ const getToken = () => {
         return null;
     }
 }
-
 export default APIService;
